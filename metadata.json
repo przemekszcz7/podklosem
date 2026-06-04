@@ -1,0 +1,6 @@
+{
+  "name": "Gościniec pod Kłosem",
+  "description": "Kompletna, nowoczesna strona internetowa typu One Page dla pensjonatu i piekarni rzemieślniczej Gościniec pod Kłosem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
